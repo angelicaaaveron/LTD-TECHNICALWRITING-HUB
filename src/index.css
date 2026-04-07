@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-ltd-red: #6B0D16;
+  --color-ltd-red-dark: #45060C;
+  --color-ltd-gold: #C5A059;
+  --color-ltd-gold-light: #D4B478;
+}
+
+@layer base {
+  * {
+    @apply border-slate-200;
+  }
+  body {
+    @apply bg-white text-slate-900 font-sans;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 rounded-full hover:bg-ltd-gold transition-colors;
+}
+
+/* Prose styles for preview */
+.prose h1 { @apply text-3xl font-bold mb-6 text-ltd-red; }
+.prose h2 { @apply text-2xl font-bold mt-8 mb-4 text-ltd-red; }
+.prose p { @apply mb-4 leading-relaxed; }
+.prose ul { @apply list-disc pl-6 mb-4; }
+.prose li { @apply mb-2; }
+
